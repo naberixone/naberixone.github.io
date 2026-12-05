@@ -153,10 +153,10 @@
       .plate button.frame {
         display: block; width: 100%; padding: 0; margin: 0;
         background: #000; border: 0; cursor: zoom-in; text-align: left;
-        aspect-ratio: 3 / 2;
+        aspect-ratio: 3 / 2; position: relative;
       }
-      .plate img { width: 100%; height: 100%; object-fit: contain; background: #000; display: block; }
-      .plate.inset { max-width: 1060px; margin-left: auto; margin-right: auto; }
+      .plate img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; display: block; }
+      .plate.inset { max-width: none; margin-left: 0; margin-right: 0; }
       .plate figcaption {
         display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap;
         padding-top: 1rem;
